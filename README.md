@@ -66,6 +66,14 @@ This allows both short-term expense monitoring and longer-term financial analysi
 
 ---
 
+### 📈 Income, Subscriptions & Investments
+
+* Income tracking and savings rate
+* Recurring subscriptions with expiry alerts
+* Multiple investment portfolios with returns and long-term projections
+
+---
+
 ## 📱 Progressive Web App
 
 Spese is implemented as a **Progressive Web App**, allowing it to behave like a native application on supported devices.
@@ -111,7 +119,10 @@ This architecture provides several advantages:
 * 📡 Offline usage
 * 💰 No infrastructure costs
 
-However, local storage is tied to the browser/device where the application is used. Clearing browser data or switching devices may result in loss of stored information if no external backup mechanism is available.
+However, local storage is tied to the browser/device where the application is used. Clearing browser data or switching devices results in the loss of stored information: use the built-in backup (🗄) regularly.
+
+* **Backup (JSON)**: expenses, income, subscriptions, budgets and investments, restorable on any device
+* **CSV export**: expenses only, for spreadsheets
 
 ---
 
@@ -264,8 +275,6 @@ Rather than attempting to replicate a complete banking application, Spese focuse
 
 Possible future developments include:
 
-* 💾 JSON/CSV data export
-* 🔄 Backup and restore
 * 📱 Improved mobile UX
 * 📊 More advanced financial analytics
 * 📈 Spending trends and forecasts
